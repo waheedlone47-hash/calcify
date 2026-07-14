@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calculate percentages, percentage change, and solve percentage problems with the free Percentage Calculator on Calcify.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Percentage Calculator - Calcify">
+  <meta property="og:description" content="Calculate percentages, percentage change, and more.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://calcify.info/calculators/percentage-calculator.html">
+  <meta name="twitter:card" content="summary">
+  <title>Percentage Calculator - Calcify</title>
+  <link rel="canonical" href="https://calcify.info/calculators/percentage-calculator.html">
+  <link rel="icon" type="image/svg+xml" href="../images/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dark-theme.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <style>
+    .calc-tabs { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; overflow-x: auto; }
+    .calc-tab { padding: 0.625rem 1.25rem; border-radius: var(--radius); font-size: 0.9375rem; font-weight: 500; color: var(--text-secondary); background: none; border: none; cursor: pointer; transition: all var(--transition); white-space: nowrap; }
+    .calc-tab:hover { color: var(--primary); background: var(--bg-secondary); }
+    .calc-tab.active { color: var(--primary); background: rgba(99, 102, 241, 0.1); }
+    .calc-panel { display: none; }
+    .calc-panel.active { display: block; animation: fadeIn 0.3s ease; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Percentage Calculator",
+    "url": "https://calcify.info/calculators/percentage-calculator.html"
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="header" role="banner">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo" aria-label="Calcify Home">
+        <img src="../images/logo.svg" alt="" class="logo-icon" width="28" height="28" aria-hidden="true">
+        <span class="logo-wordmark">Calcify</span>
+      </a>
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../categories.html" class="nav-link">Categories</a>
+        <a href="../about.html" class="nav-link">About</a>
+        <a href="../contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="calculator-page">
+      <div class="container">
+        <div class="calculator-layout">
+          <div class="calculator-main">
+            <nav aria-label="Breadcrumb">
+              <div class="breadcrumb">
+                <a href="../index.html">Home</a>
+                <span class="breadcrumb-separator" aria-hidden="true">/</span>
+                <a href="../categories.html">Categories</a>
+                <span class="breadcrumb-separator" aria-hidden="true">/</span>
+                <span class="breadcrumb-current">Percentage Calculator</span>
+              </div>
+            </nav>
+
+            <div class="calculator-container">
+              <div class="calculator-header">
+                <h1>Percentage Calculator</h1>
+                <p>Calculate percentages, percentage change, and solve percentage problems easily.</p>
+              </div>
+
+              <div class="calc-tabs" role="tablist">
+                <button class="calc-tab active" data-tab="panel-1" role="tab" aria-selected="true">What is X% of Y?</button>
+                <button class="calc-tab" data-tab="panel-2" role="tab" aria-selected="false">X is what % of Y?</button>
+                <button class="calc-tab" data-tab="panel-3" role="tab" aria-selected="false">% Change</button>
+              </div>
+
+              <div id="panel-1" class="calc-panel active">
+                <form id="percentage-form-1">
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="percentage-of" class="form-label">Percentage (%)</label>
+                      <input type="number" id="percentage-of" class="form-input" placeholder="e.g., 20" step="0.01" required>
+                    </div>
+                    <div class="form-group">
+                      <label for="total-of" class="form-label">Of Total</label>
+                      <input type="number" id="total-of" class="form-input" placeholder="e.g., 150" step="0.01" required>
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-primary btn-lg">Calculate</button>
+                </form>
+              </div>
+
+              <div id="panel-2" class="calc-panel">
+                <form id="percentage-form-2">
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="part-value" class="form-label">Part Value</label>
+                      <input type="number" id="part-value" class="form-input" placeholder="e.g., 30" step="0.01" required>
+                    </div>
+                    <div class="form-group">
+                      <label for="total-value" class="form-label">Total Value</label>
+                      <input type="number" id="total-value" class="form-input" placeholder="e.g., 150" step="0.01" required>
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-primary btn-lg">Calculate</button>
+                </form>
+              </div>
+
+              <div id="panel-3" class="calc-panel">
+                <form id="percentage-form-3">
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="original-value" class="form-label">Original Value</label>
+                      <input type="number" id="original-value" class="form-input" placeholder="e.g., 100" step="0.01" required>
+                    </div>
+                    <div class="form-group">
+                      <label for="new-value" class="form-label">New Value</label>
+                      <input type="number" id="new-value" class="form-input" placeholder="e.g., 120" step="0.01" required>
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-primary btn-lg">Calculate</button>
+                </form>
+              </div>
+
+              <div id="percentage-result" class="result-container"></div>
+            </div>
+
+            <div class="info-section">
+              <h2>About the Percentage Calculator</h2>
+              <p>This versatile calculator handles three common percentage problems that arise in everyday life, from calculating discounts to analyzing data changes.</p>
+
+              <h3>How It Works</h3>
+              <p>The calculator uses fundamental percentage formulas to solve three types of problems: finding a percentage of a number, determining what percentage one number is of another, and calculating percentage change between two values.</p>
+
+              <h3>Formulas</h3>
+              <div class="formula-box">
+                What is X% of Y? = (X / 100) x Y
+                <br><br>
+                X is what % of Y? = (X / Y) x 100
+                <br><br>
+                Percentage Change = ((New - Original) / Original) x 100
+              </div>
+
+              <h3>Example</h3>
+              <div class="example-box">
+                <h4>Example: Discount Calculation</h4>
+                <p><strong>Original Price:</strong> $80<br>
+                <strong>Discount:</strong> 25%</p>
+                <p><strong>Discount Amount:</strong> 25% of $80 = $20<br>
+                <strong>Final Price:</strong> $80 - $20 = $60</p>
+              </div>
+
+              <h3>FAQ</h3>
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  How do I calculate a percentage increase?
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="faq-answer">
+                  <p>Use the "Percentage Change" tab. Enter the original value and the new value. The calculator will show you the percentage increase (or decrease) and the absolute difference.</p>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  Can I calculate percentage decrease too?
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="faq-answer">
+                  <p>Yes! The percentage change calculator handles both increases and decreases. If the new value is lower than the original, it will show a negative percentage (decrease).</p>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  What is the difference between percentage and percentage points?
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="faq-answer">
+                  <p>Percentage refers to a relative change (e.g., 10% of 100 is 10). Percentage points refer to the arithmetic difference between two percentages (e.g., going from 10% to 15% is a 5 percentage point increase, but a 50% relative increase).</p>
+                </div>
+              </div>
+
+              <button class="share-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                Share this calculator
+              </button>
+            </div>
+          </div>
+
+          <aside class="calculator-sidebar" aria-label="Related calculators">
+            <h3 style="font-size: 1.125rem; margin-bottom: 1rem; color: var(--text-primary);">Related Calculators</h3>
+            <div class="related-grid">
+              <a href="age-calculator.html" class="related-item">
+                <div class="related-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <div class="related-info">
+                  <h4>Age Calculator</h4>
+                  <p>Calculate exact age</p>
+                </div>
+              </a>
+              <a href="bmi-calculator.html" class="related-item">
+                <div class="related-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                </div>
+                <div class="related-info">
+                  <h4>BMI Calculator</h4>
+                  <p>Calculate Body Mass Index</p>
+                </div>
+              </a>
+              <a href="loan-calculator.html" class="related-item">
+                <div class="related-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
+                </div>
+                <div class="related-info">
+                  <h4>Loan Calculator</h4>
+                  <p>Calculate loan payments</p>
+                </div>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo" aria-label="Calcify Home">
+        <img src="../images/logo.svg" alt="" class="logo-icon" width="28" height="28" aria-hidden="true">
+        <span class="logo-wordmark">Calcify</span>
+          </a>
+          <p>Beautiful, fast, and accurate calculators for every need.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Calculators</h4>
+          <div class="footer-links">
+            <a href="age-calculator.html">Age Calculator</a>
+            <a href="bmi-calculator.html">BMI Calculator</a>
+            <a href="percentage-calculator.html">Percentage Calculator</a>
+            <a href="loan-calculator.html">Loan Calculator</a>
+            <a href="compound-interest-calculator.html">Compound Interest</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Company</h4>
+          <div class="footer-links">
+            <a href="../about.html">About</a>
+            <a href="../contact.html">Contact</a>
+            <a href="../privacy.html">Privacy Policy</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Legal</h4>
+          <div class="footer-links">
+            <a href="../privacy.html">Privacy</a>
+            <a href="../privacy.html">Terms</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Calcify · Made with care to provide fast, reliable calculations.</p>
+        <div class="footer-social">
+          <a href="https://twitter.com/calcify" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Scroll to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <script src="../js/utils.js"></script>
+  <script src="../js/theme.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/calculators/percentage.js"></script>
+</body>
+</html>

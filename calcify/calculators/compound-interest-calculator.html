@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calculate compound interest and see how your investments grow over time with the free Compound Interest Calculator on Calcify.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Compound Interest Calculator - Calcify">
+  <meta property="og:description" content="Calculate compound interest and investment growth.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://calcify.info/calculators/compound-interest-calculator.html">
+  <meta name="twitter:card" content="summary">
+  <title>Compound Interest Calculator - Calcify</title>
+  <link rel="canonical" href="https://calcify.info/calculators/compound-interest-calculator.html">
+  <link rel="icon" type="image/svg+xml" href="../images/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dark-theme.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Compound Interest Calculator",
+    "url": "https://calcify.info/calculators/compound-interest-calculator.html"
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="header" role="banner">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo" aria-label="Calcify Home">
+        <img src="../images/logo.svg" alt="" class="logo-icon" width="28" height="28" aria-hidden="true">
+        <span class="logo-wordmark">Calcify</span>
+      </a>
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../categories.html" class="nav-link">Categories</a>
+        <a href="../about.html" class="nav-link">About</a>
+        <a href="../contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="calculator-page">
+      <div class="container">
+        <div class="calculator-layout">
+          <div class="calculator-main">
+            <nav aria-label="Breadcrumb">
+              <div class="breadcrumb">
+                <a href="../index.html">Home</a>
+                <span class="breadcrumb-separator" aria-hidden="true">/</span>
+                <a href="../categories.html">Categories</a>
+                <span class="breadcrumb-separator" aria-hidden="true">/</span>
+                <span class="breadcrumb-current">Compound Interest Calculator</span>
+              </div>
+            </nav>
+
+            <div class="calculator-container">
+              <div class="calculator-header">
+                <h1>Compound Interest Calculator</h1>
+                <p>Calculate compound interest and see how your investments grow over time with regular contributions.</p>
+              </div>
+
+              <form id="compound-form" class="calculator-form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="principal" class="form-label">Initial Investment ($)</label>
+                    <input type="number" id="principal" class="form-input" placeholder="e.g., 10000" step="100" min="0" required aria-required="true">
+                  </div>
+                  <div class="form-group">
+                    <label for="rate" class="form-label">Annual Interest Rate (%)</label>
+                    <input type="number" id="rate" class="form-input" placeholder="e.g., 7" step="0.01" min="0" required aria-required="true">
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="years" class="form-label">Time (Years)</label>
+                    <input type="number" id="years" class="form-input" placeholder="e.g., 20" step="1" min="1" required aria-required="true">
+                  </div>
+                  <div class="form-group">
+                    <label for="frequency" class="form-label">Compounding Frequency</label>
+                    <select id="frequency" class="form-select">
+                      <option value="1">Annually</option>
+                      <option value="2">Semi-Annually</option>
+                      <option value="4">Quarterly</option>
+                      <option value="12" selected>Monthly</option>
+                      <option value="52">Weekly</option>
+                      <option value="365">Daily</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="monthly-contribution" class="form-label">Monthly Contribution ($) - Optional</label>
+                  <input type="number" id="monthly-contribution" class="form-input" placeholder="e.g., 500" step="10" min="0">
+                  <p class="form-hint">Add regular monthly contributions to see the power of compound interest</p>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg">
+                  Calculate Compound Interest
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+              </form>
+
+              <div id="compound-result" class="result-container"></div>
+            </div>
+
+            <div class="info-section">
+              <h2>About the Compound Interest Calculator</h2>
+              <p>Compound interest is one of the most powerful concepts in finance. Unlike simple interest, compound interest earns interest on both your initial investment and the accumulated interest from previous periods. This creates exponential growth over time.</p>
+
+              <h3>How It Works</h3>
+              <p>The calculator uses the compound interest formula to project your investment growth. It also accounts for regular monthly contributions, which dramatically accelerate wealth building through dollar-cost averaging.</p>
+
+              <h3>Formula</h3>
+              <div class="formula-box">
+                A = P(1 + r/n)^(nt) + PMT x [((1 + r/n)^(nt) - 1) / (r/n)]
+                <br><br>
+                Where:
+                <br>A = Final amount
+                <br>P = Principal (initial investment)
+                <br>r = Annual interest rate (decimal)
+                <br>n = Compounding frequency per year
+                <br>t = Time in years
+                <br>PMT = Monthly contribution
+              </div>
+
+              <h3>The Rule of 72</h3>
+              <p>A quick way to estimate how long it takes to double your investment: divide 72 by your annual interest rate. For example, at 8% interest, your money doubles approximately every 9 years (72 / 8 = 9).</p>
+
+              <h3>Example</h3>
+              <div class="example-box">
+                <h4>Example: Retirement Savings</h4>
+                <p><strong>Initial Investment:</strong> $10,000<br>
+                <strong>Monthly Contribution:</strong> $500<br>
+                <strong>Interest Rate:</strong> 8% annually<br>
+                <strong>Time:</strong> 30 years</p>
+                <p><strong>Final Amount:</strong> $823,799.60<br>
+                <strong>Total Invested:</strong> $190,000<br>
+                <strong>Interest Earned:</strong> $633,799.60</p>
+              </div>
+
+              <h3>FAQ</h3>
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  What is the difference between simple and compound interest?
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="faq-answer">
+                  <p>Simple interest is calculated only on the principal amount. Compound interest is calculated on the principal plus any accumulated interest. Over time, compound interest generates significantly higher returns because you earn "interest on interest."</p>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  How does compounding frequency affect returns?
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="faq-answer">
+                  <p>The more frequently interest compounds, the higher your returns. Daily compounding yields slightly more than monthly, which yields more than quarterly or annual. However, the difference between monthly and daily compounding is usually small for most interest rates.</p>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  When should I start investing?
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="faq-answer">
+                  <p>The best time to start investing was yesterday. The second best time is today. Due to compound interest, starting early gives your money more time to grow. Even small amounts invested early can outperform larger amounts invested later.</p>
+                </div>
+              </div>
+
+              <button class="share-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                Share this calculator
+              </button>
+            </div>
+          </div>
+
+          <aside class="calculator-sidebar" aria-label="Related calculators">
+            <h3 style="font-size: 1.125rem; margin-bottom: 1rem; color: var(--text-primary);">Related Calculators</h3>
+            <div class="related-grid">
+              <a href="loan-calculator.html" class="related-item">
+                <div class="related-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
+                </div>
+                <div class="related-info">
+                  <h4>Loan Calculator</h4>
+                  <p>Calculate loan payments</p>
+                </div>
+              </a>
+              <a href="age-calculator.html" class="related-item">
+                <div class="related-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <div class="related-info">
+                  <h4>Age Calculator</h4>
+                  <p>Calculate exact age</p>
+                </div>
+              </a>
+              <a href="percentage-calculator.html" class="related-item">
+                <div class="related-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="5" x2="5" y2="19"></line><circle cx="6.5" cy="6.5" r="2.5"></circle><circle cx="17.5" cy="17.5" r="2.5"></circle></svg>
+                </div>
+                <div class="related-info">
+                  <h4>Percentage Calculator</h4>
+                  <p>Calculate percentages</p>
+                </div>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo" aria-label="Calcify Home">
+        <img src="../images/logo.svg" alt="" class="logo-icon" width="28" height="28" aria-hidden="true">
+        <span class="logo-wordmark">Calcify</span>
+          </a>
+          <p>Beautiful, fast, and accurate calculators for every need.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Calculators</h4>
+          <div class="footer-links">
+            <a href="age-calculator.html">Age Calculator</a>
+            <a href="bmi-calculator.html">BMI Calculator</a>
+            <a href="percentage-calculator.html">Percentage Calculator</a>
+            <a href="loan-calculator.html">Loan Calculator</a>
+            <a href="compound-interest-calculator.html">Compound Interest</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Company</h4>
+          <div class="footer-links">
+            <a href="../about.html">About</a>
+            <a href="../contact.html">Contact</a>
+            <a href="../privacy.html">Privacy Policy</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Legal</h4>
+          <div class="footer-links">
+            <a href="../privacy.html">Privacy</a>
+            <a href="../privacy.html">Terms</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Calcify · Made with care to provide fast, reliable calculations.</p>
+        <div class="footer-social">
+          <a href="https://twitter.com/calcify" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Scroll to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <script src="../js/utils.js"></script>
+  <script src="../js/theme.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/calculators/compound-interest.js"></script>
+</body>
+</html>

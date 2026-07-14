@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calcify - Calculate anything instantly. Free online calculators for finance, health, math, and more. Beautiful, fast, and privacy-focused.">
+  <meta name="author" content="Calcify">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Calcify - Calculate Anything Instantly">
+  <meta property="og:description" content="Free online calculators for finance, health, math, and more. Beautiful, fast, and privacy-focused.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://calcify.info/">
+  <meta property="og:image" content="https://calcify.info/images/og-image.png">
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calcify - Calculate Anything Instantly">
+  <meta name="twitter:description" content="Free online calculators for finance, health, math, and more.">
+  <meta name="twitter:image" content="https://calcify.info/images/og-image.png">
+
+  <title>Calcify - Calculate Anything Instantly</title>
+  <link rel="canonical" href="https://calcify.info/">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dark-theme.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Calcify",
+    "url": "https://calcify.info/",
+    "description": "Calculate anything instantly with free online calculators for finance, health, math, and more.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://calcify.info/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Calcify",
+    "url": "https://calcify.info/",
+    "logo": "https://calcify.info/images/logo.svg",
+    "sameAs": [
+      "https://twitter.com/calcify"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Calcify Home">
+        <img src="images/logo.svg" alt="" class="logo-icon" width="28" height="28" aria-hidden="true">
+        <span class="logo-wordmark">Calcify</span>
+      </a>
+
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="categories.html" class="nav-link">Categories</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+          100% Free & Privacy-Focused
+        </div>
+        <h1>Calculate Anything Instantly</h1>
+        <p>Beautiful, fast, and accurate calculators for every need. No signup. No tracking. All calculations stay in your browser.</p>
+
+        <!-- Search Bar -->
+        <div class="search-container">
+          <div class="search-input-wrapper">
+            <span class="search-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            </span>
+            <input 
+              type="search" 
+              class="search-input" 
+              placeholder="Search calculators..." 
+              aria-label="Search calculators"
+              autocomplete="off"
+            >
+          </div>
+          <div class="search-results" role="listbox" aria-label="Search results"></div>
+        </div>
+
+        <div class="hero-actions" style="margin-top: 2rem;">
+          <a href="categories.html" class="btn btn-primary btn-lg">
+            Browse Calculators
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="#popular" class="btn btn-secondary btn-lg">Popular Calculators</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Categories -->
+    <section class="section" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="categories-heading">Popular Categories</h2>
+          <p>Browse calculators by category to find exactly what you need.</p>
+        </div>
+        <div class="categories-grid stagger-children">
+          <div class="category-card" data-href="categories.html#finance" tabindex="0" role="link">
+            <div class="category-icon" style="background: linear-gradient(135deg, #6366f1, #8b5cf6);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+            </div>
+            <div class="category-info">
+              <h3>Finance</h3>
+              <p>Loans, interest, investments</p>
+            </div>
+          </div>
+
+          <div class="category-card" data-href="categories.html#health" tabindex="0" role="link">
+            <div class="category-icon" style="background: linear-gradient(135deg, #22c55e, #10b981);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+            </div>
+            <div class="category-info">
+              <h3>Health</h3>
+              <p>BMI, calories, fitness</p>
+            </div>
+          </div>
+
+          <div class="category-card" data-href="categories.html#math" tabindex="0" role="link">
+            <div class="category-icon" style="background: linear-gradient(135deg, #f59e0b, #f97316);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="19" x2="20" y2="19"></line><polyline points="4 15 8 9 12 11 16 6 20 10"></polyline></svg>
+            </div>
+            <div class="category-info">
+              <h3>Math</h3>
+              <p>Percentages, fractions, algebra</p>
+            </div>
+          </div>
+
+          <div class="category-card" data-href="categories.html#time" tabindex="0" role="link">
+            <div class="category-icon" style="background: linear-gradient(135deg, #06b6d4, #0ea5e9);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <div class="category-info">
+              <h3>Time</h3>
+              <p>Age, date, duration</p>
+            </div>
+          </div>
+
+          <div class="category-card" data-href="categories.html#developer" tabindex="0" role="link">
+            <div class="category-icon" style="background: linear-gradient(135deg, #ec4899, #f43f5e);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <div class="category-info">
+              <h3>Developer</h3>
+              <p>Code, data, conversions</p>
+            </div>
+          </div>
+
+          <div class="category-card" data-href="categories.html#converters" tabindex="0" role="link">
+            <div class="category-icon" style="background: linear-gradient(135deg, #8b5cf6, #a855f7);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"></path><path d="M16 16h5v5"></path></svg>
+            </div>
+            <div class="category-info">
+              <h3>Converters</h3>
+              <p>Units, currencies, formats</p>
+            </div>
+          </div>
+
+          <div class="category-card" data-href="categories.html#education" tabindex="0" role="link">
+            <div class="category-icon" style="background: linear-gradient(135deg, #14b8a6, #06b6d4);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+            </div>
+            <div class="category-info">
+              <h3>Education</h3>
+              <p>Grades, GPA, study tools</p>
+            </div>
+          </div>
+
+          <div class="category-card" data-href="categories.html#business" tabindex="0" role="link">
+            <div class="category-icon" style="background: linear-gradient(135deg, #f97316, #fb923c);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+            </div>
+            <div class="category-info">
+              <h3>Business</h3>
+              <p>Profit, tax, ROI</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Calculators -->
+    <section id="popular" class="section" aria-labelledby="popular-heading" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="popular-heading">Popular Calculators</h2>
+          <p>Most used calculators by our community.</p>
+        </div>
+        <div class="calculators-grid stagger-children">
+          <div class="calculator-card" data-href="calculators/age-calculator.html" tabindex="0" role="link">
+            <div class="calculator-card-header">
+              <div class="card-icon" style="background: linear-gradient(135deg, #06b6d4, #0ea5e9);">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              </div>
+            </div>
+            <div class="calculator-card-body">
+              <h3 class="card-title">Age Calculator</h3>
+              <p class="card-text">Calculate your exact age in years, months, days, and more with precision.</p>
+            </div>
+            <div class="calculator-card-footer">
+              <span class="calculator-tag">Time</span>
+              <span class="calculator-arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </div>
+          </div>
+
+          <div class="calculator-card" data-href="calculators/bmi-calculator.html" tabindex="0" role="link">
+            <div class="calculator-card-header">
+              <div class="card-icon" style="background: linear-gradient(135deg, #22c55e, #10b981);">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+              </div>
+            </div>
+            <div class="calculator-card-body">
+              <h3 class="card-title">BMI Calculator</h3>
+              <p class="card-text">Calculate Body Mass Index and check your health status with personalized tips.</p>
+            </div>
+            <div class="calculator-card-footer">
+              <span class="calculator-tag">Health</span>
+              <span class="calculator-arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </div>
+          </div>
+
+          <div class="calculator-card" data-href="calculators/percentage-calculator.html" tabindex="0" role="link">
+            <div class="calculator-card-header">
+              <div class="card-icon" style="background: linear-gradient(135deg, #f59e0b, #f97316);">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="5" x2="5" y2="19"></line><circle cx="6.5" cy="6.5" r="2.5"></circle><circle cx="17.5" cy="17.5" r="2.5"></circle></svg>
+              </div>
+            </div>
+            <div class="calculator-card-body">
+              <h3 class="card-title">Percentage Calculator</h3>
+              <p class="card-text">Calculate percentages, percentage change, and solve percentage problems easily.</p>
+            </div>
+            <div class="calculator-card-footer">
+              <span class="calculator-tag">Math</span>
+              <span class="calculator-arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </div>
+          </div>
+
+          <div class="calculator-card" data-href="calculators/loan-calculator.html" tabindex="0" role="link">
+            <div class="calculator-card-header">
+              <div class="card-icon" style="background: linear-gradient(135deg, #6366f1, #8b5cf6);">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
+              </div>
+            </div>
+            <div class="calculator-card-body">
+              <h3 class="card-title">Loan Calculator</h3>
+              <p class="card-text">Calculate monthly payments, total interest, and view full amortization schedules.</p>
+            </div>
+            <div class="calculator-card-footer">
+              <span class="calculator-tag">Finance</span>
+              <span class="calculator-arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </div>
+          </div>
+
+          <div class="calculator-card" data-href="calculators/compound-interest-calculator.html" tabindex="0" role="link">
+            <div class="calculator-card-header">
+              <div class="card-icon" style="background: linear-gradient(135deg, #ec4899, #f43f5e);">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+              </div>
+            </div>
+            <div class="calculator-card-body">
+              <h3 class="card-title">Compound Interest</h3>
+              <p class="card-text">Calculate compound interest and see how your investments grow over time.</p>
+            </div>
+            <div class="calculator-card-footer">
+              <span class="calculator-tag">Finance</span>
+              <span class="calculator-arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Calcify -->
+    <section class="section" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="why-heading">Why Choose Calcify</h2>
+          <p>Designed with care for the best calculator experience.</p>
+        </div>
+        <div class="features-grid stagger-children">
+          <div class="feature-card">
+            <div class="feature-icon" style="background: linear-gradient(135deg, #6366f1, #8b5cf6);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+            </div>
+            <h3>Lightning Fast</h3>
+            <p>All calculations happen instantly in your browser. No server requests, no waiting.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" style="background: linear-gradient(135deg, #22c55e, #10b981);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            </div>
+            <h3>Privacy First</h3>
+            <p>Your data never leaves your device. No tracking, no cookies, no analytics.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" style="background: linear-gradient(135deg, #f59e0b, #f97316);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+            </div>
+            <h3>Mobile Friendly</h3>
+            <p>Works beautifully on any device. Responsive design that adapts to your screen.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" style="background: linear-gradient(135deg, #06b6d4, #0ea5e9);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            </div>
+            <h3>Accessible</h3>
+            <p>Built with accessibility in mind. Keyboard navigation, ARIA labels, and screen reader support.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" style="background: linear-gradient(135deg, #ec4899, #f43f5e);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+            </div>
+            <h3>Beautiful Design</h3>
+            <p>Modern, clean interface with dark mode support. Calculating has never looked this good.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" style="background: linear-gradient(135deg, #14b8a6, #06b6d4);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            </div>
+            <h3>Detailed Results</h3>
+            <p>Get comprehensive breakdowns, formulas, examples, and related information with every calculation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section" aria-label="Statistics" style="background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white;">
+      <div class="container">
+        <div class="stats-grid">
+          <div>
+            <div class="stat-number" style="color: white; -webkit-text-fill-color: white;">5+</div>
+            <div class="stat-label" style="color: rgba(255,255,255,0.8);">Calculators</div>
+          </div>
+          <div>
+            <div class="stat-number" style="color: white; -webkit-text-fill-color: white;">100%</div>
+            <div class="stat-label" style="color: rgba(255,255,255,0.8);">Free</div>
+          </div>
+          <div>
+            <div class="stat-number" style="color: white; -webkit-text-fill-color: white;">0</div>
+            <div class="stat-label" style="color: rgba(255,255,255,0.8);">Trackers</div>
+          </div>
+          <div>
+            <div class="stat-number" style="color: white; -webkit-text-fill-color: white;">∞</div>
+            <div class="stat-label" style="color: rgba(255,255,255,0.8);">Calculations</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" aria-label="Calcify Home">
+            <img src="images/logo.svg" alt="" class="logo-icon" width="28" height="28" aria-hidden="true">
+            <span class="logo-wordmark">Calcify</span>
+          </a>
+          <p>Beautiful, fast, and accurate calculators for every need. No signup. No tracking.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Calculators</h4>
+          <div class="footer-links">
+            <a href="calculators/age-calculator.html">Age Calculator</a>
+            <a href="calculators/bmi-calculator.html">BMI Calculator</a>
+            <a href="calculators/percentage-calculator.html">Percentage Calculator</a>
+            <a href="calculators/loan-calculator.html">Loan Calculator</a>
+            <a href="calculators/compound-interest-calculator.html">Compound Interest</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Company</h4>
+          <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="privacy.html">Privacy Policy</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Legal</h4>
+          <div class="footer-links">
+            <a href="privacy.html">Privacy</a>
+            <a href="privacy.html">Terms</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Calcify · Made with care to provide fast, reliable calculations.</p>
+        <div class="footer-social">
+          <a href="https://twitter.com/calcify" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" aria-label="Scroll to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="js/utils.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
